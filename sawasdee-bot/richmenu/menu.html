@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!-- The rich menu picture (2500 x 1686). setup_richmenu.py screenshots this with headless Chrome.
+     Tap areas (in setup_richmenu.py): banner = top 1020px, then 3 equal tiles. -->
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;600&display=block" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 2500px; height: 1686px; overflow: hidden; }
+  body { background: #FFF6E6; font-family: "Mitr", sans-serif; position: relative; }
+
+  .banner {
+    position: absolute; left: 40px; top: 40px; width: 2420px; height: 940px;
+    border-radius: 70px; overflow: hidden;
+    background: linear-gradient(120deg, #FFD93B 0%, #FFB547 55%, #FF8FC8 100%);
+    box-shadow: 0 16px 40px rgba(160, 90, 0, .25);
+  }
+  .banner::before {           /* soft light */
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 15% 0%, rgba(255,255,255,.6), rgba(255,255,255,0) 55%);
+  }
+  .text { position: absolute; left: 130px; top: 130px; width: 1400px; }
+  .dots { display: flex; gap: 22px; margin-bottom: 50px; }
+  .dots span { width: 56px; height: 56px; border-radius: 50%; border: 6px solid #fff; box-shadow: 0 4px 10px rgba(0,0,0,.15); }
+  h1 { font-size: 165px; line-height: 1.15; white-space: nowrap; font-weight: 600; color: #fff;
+       text-shadow: 0 8px 0 #C46A00, 0 14px 30px rgba(120,60,0,.35); }
+  .sub { margin-top: 40px; font-size: 72px; color: #7A4300; }
+  .go {
+    display: inline-block; margin-top: 60px; padding: 30px 80px;
+    background: #fff; color: #E0701A; border-radius: 999px;
+    font-size: 78px; font-weight: 600; box-shadow: 0 10px 24px rgba(120,60,0,.25);
+  }
+
+  /* little photo cards on the right */
+  .card {
+    position: absolute; width: 470px; height: 560px; background: #fff; border-radius: 40px;
+    padding: 28px; box-shadow: 0 18px 40px rgba(0,0,0,.22);
+  }
+  .card div { width: 100%; height: 100%; border-radius: 26px; display: flex; align-items: center; justify-content: center; font-size: 220px; }
+  .c1 { left: 1500px; top: 230px; transform: rotate(-10deg); }
+  .c1 div { background: linear-gradient(160deg, #9EE6B3, #4CC26A); }
+  .c2 { left: 1830px; top: 150px; transform: rotate(8deg); }
+  .c2 div { background: linear-gradient(160deg, #BFE6FA, #5BC0F0); }
+
+  .tile {
+    position: absolute; top: 1030px; width: 773px; height: 616px;
+    background: #fff; border-radius: 60px;
+    box-shadow: 0 12px 30px rgba(160, 90, 0, .15);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+  }
+  .t1 { left: 40px; } .t2 { left: 863px; } .t3 { left: 1687px; }
+  .icon { width: 230px; height: 230px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 130px; }
+  .t1 .icon { background: #FFF1B8; } .t2 .icon { background: #FFE0F0; } .t3 .icon { background: #DDF5E3; }
+  .label { margin-top: 36px; font-size: 92px; font-weight: 600; color: #4A3A2A; }
+  .hint { margin-top: 4px; font-size: 56px; color: #A08C78; }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="text">
+      <div class="dots">
+        <span style="background:#FFD93B"></span><span style="background:#FF8FC8"></span>
+        <span style="background:#4CC26A"></span><span style="background:#FF9A3C"></span>
+        <span style="background:#5BC0F0"></span><span style="background:#9B6BD6"></span>
+        <span style="background:#F0484A"></span>
+      </div>
+      <h1>ทำรูปสวัสดีวันนี้</h1>
+      <p class="sub">ใช้รูปของคุณเอง · สีตามวันอัตโนมัติ</p>
+      <span class="go">แตะเพื่อเริ่ม →</span>
+    </div>
+    <div class="card c1"><div>🌸</div></div>
+    <div class="card c2"><div>🌼</div></div>
+  </div>
+
+  <div class="tile t1"><div class="icon">📖</div><p class="label">วิธีใช้</p><p class="hint">ทำยังไงนะ</p></div>
+  <div class="tile t2"><div class="icon">🎨</div><p class="label">สีวันนี้</p><p class="hint">สีประจำวัน</p></div>
+  <div class="tile t3"><div class="icon">💌</div><p class="label">ชวนเพื่อน</p><p class="hint">แนะนำให้เพื่อน</p></div>
+</body>
+</html>
